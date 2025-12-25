@@ -9,7 +9,7 @@ environment:
 # Add regular dependencies here.
 dependencies:
   # path: ^1.8.0
-  analyzer: ^6.8.0
+  analyzer: ^6.4.1
 
 dev_dependencies:
   lints: ^5.0.0
